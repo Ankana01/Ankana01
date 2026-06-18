@@ -7,6 +7,7 @@ Over the last 1.5+ years, I've worked as a Data Analyst, helping organizations m
 ### What I work with
 
 **Brain**
+
 Python  
 SQL  
 Power BI & Tableau  
@@ -31,4 +32,4 @@ When I'm not working with data, you'll probably find me planning my next trip, o
 
 ankanabhowmick321@gmail.com
 
-LinkedIn: [(https://www.linkedin.com/in/ankana-bhowmick-660239212/)]
+LinkedIn: https://www.linkedin.com/in/ankana-bhowmick-660239212/
